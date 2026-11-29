@@ -1,0 +1,93 @@
+name: daily
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # 03:17 UTC ≈ morning in Palestine
+  workflow_dispatch:
+    inputs:
+      topicId:
+        description: "Topic id to force (optional, e.g. verify-news)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: pipeline
+  cancel-in-progress: false
+
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+
+      - run: npm ci
+
+      # Linux runners have no colour emoji font; the chat bubbles use emoji.
+      - name: Install emoji font
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+
+      # Restored after `npm ci`, which wipes node_modules.
+      - name: Cache Remotion browser
+        uses: actions/cache@v4
+        with:
+          path: node_modules/.remotion
+          key: remotion-browser-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      # Ayat, tafsir and recitations (cache/ayat, cache/audio). A new key each run saves new entries.
+      - name: Cache ayah data
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: ayat-cache-${{ github.run_id }}
+          restore-keys: ayat-cache-
+
+      - name: Generate, render and send for review
+        env:
+          AI_PROVIDER: ${{ secrets.AI_PROVIDER }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ secrets.GEMINI_MODEL }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: ${{ secrets.CLAUDE_MODEL }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TOPIC_ID: ${{ inputs.topicId }}
+        run: |
+          if [ -n "$TOPIC_ID" ]; then
+            npm run daily -- --topic "$TOPIC_ID"
+          else
+            npm run daily
+          fi
+
+      # The mp4 is not committed; keep it a few days for inspection.
+      - name: Upload video
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: episode-video
+          path: out/episodes/*.mp4
+          if-no-files-found: ignore
+          retention-days: 7
+
+      - name: Commit state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state data/topics.json
+          if [ -d episodes ]; then git add episodes; fi
+          if git diff --cached --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "daily: new episode"
+          git pull --rebase
+          git push

@@ -1,0 +1,29 @@
+{
+  "topicId": "verify-news",
+  "ayahRef": "49:6",
+  "script": {
+    "title": "الخبر العاجل",
+    "hook": "🚨عاجل🚨 انشروا بسرعة قبل ما ينحذف!!",
+    "before": [
+      { "type": "forwarded", "from": "um_sami", "text": "🚨عاجل🚨 انشروا بسرعة قبل ما ينحذف!!" },
+      { "type": "text", "from": "karam", "text": "يا ساتر 😱" },
+      { "type": "text", "from": "abu_alabd", "text": "لا حول ولا قوة إلا بالله، بعتها لجروب الجيران 👍" },
+      { "type": "text", "from": "ziad", "text": "..." },
+      { "type": "text", "from": "sama", "text": "خالتو مين المصدر؟ 🤔" },
+      { "type": "text", "from": "um_sami", "text": "وصلتني من جروب الحارة، كلهم بعتوها!!" },
+      { "type": "sticker", "from": "karam", "emoji": "😬" }
+    ],
+    "pause": {
+      "question": "شو كنت رح تعمل؟",
+      "optionA": "أنشرها، يمكن تكون صح",
+      "optionB": "أتأكد أول"
+    },
+    "after": [
+      { "type": "text", "from": "sama", "text": "دورت عليه، الخبر طلع مش صحيح 🙂" },
+      { "type": "text", "from": "um_sami", "text": "والله ما كان قصدي 🙏" },
+      { "type": "text", "from": "abu_alabd", "text": "الله يسامحنا، رح أبعت تصحيح لجروب الجيران 🌹" },
+      { "type": "text", "from": "karam", "text": "من اليوم ما بنشر إشي قبل ما أسأل سما 😂" }
+    ],
+    "cta": "إنت كم مرة نشرت خبر قبل ما تتأكد؟ 👇"
+  }
+}

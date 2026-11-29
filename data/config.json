@@ -1,0 +1,80 @@
+{
+  "channelName": "الجروب",
+  "reciter": {
+    "name": "سعد الغامدي",
+    "everyayahFolder": "Ghamadi_40kbps"
+  },
+  "activeGroupId": "family",
+  "groups": [
+    {
+      "id": "family",
+      "name": "العيلة 🏡",
+      "avatarEmoji": "🏡",
+      "members": [
+        "abu_alabd",
+        "um_sami",
+        "karam",
+        "sama",
+        "ziad"
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "id": "zaytoun",
+      "label": "زيتون",
+      "dark": false,
+      "background": "#E8EEE4",
+      "pattern": "#D6E0D0",
+      "header": "#23443A",
+      "headerText": "#F3F7F1",
+      "bubble": "#FFFFFF",
+      "bubbleText": "#1C2824",
+      "muted": "#6E7D76",
+      "accent": "#2E7D5B",
+      "systemPill": "#D3DED0"
+    },
+    {
+      "id": "ramli",
+      "label": "رملي",
+      "dark": false,
+      "background": "#F3EBDD",
+      "pattern": "#E7DCC8",
+      "header": "#5A4434",
+      "headerText": "#FBF5EA",
+      "bubble": "#FFFDF8",
+      "bubbleText": "#2B221B",
+      "muted": "#8A7A6A",
+      "accent": "#B8743A",
+      "systemPill": "#E5D9C3"
+    },
+    {
+      "id": "bahr",
+      "label": "بحر",
+      "dark": false,
+      "background": "#E2EDF2",
+      "pattern": "#D0E1E9",
+      "header": "#1E4B5F",
+      "headerText": "#EEF6F9",
+      "bubble": "#FFFFFF",
+      "bubbleText": "#16262E",
+      "muted": "#667F8A",
+      "accent": "#2A7A9B",
+      "systemPill": "#CCDDE5"
+    },
+    {
+      "id": "layl",
+      "label": "ليل",
+      "dark": true,
+      "background": "#121A21",
+      "pattern": "#18222B",
+      "header": "#1A2630",
+      "headerText": "#E6EDF2",
+      "bubble": "#1F2B36",
+      "bubbleText": "#E6EDF2",
+      "muted": "#8395A3",
+      "accent": "#5FA8D3",
+      "systemPill": "#22303B"
+    }
+  ]
+}

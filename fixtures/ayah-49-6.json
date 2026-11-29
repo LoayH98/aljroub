@@ -1,0 +1,18 @@
+{
+  "ref": "49:6",
+  "surahNumber": 49,
+  "surahName": "سُورَةُ الحُجُرَاتِ",
+  "numberInSurah": 6,
+  "globalNumber": 4618,
+  "text": "يَٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوٓاْ إِن جَآءَكُمۡ فَاسِقُۢ بِنَبَإٖ فَتَبَيَّنُوٓاْ أَن تُصِيبُواْ قَوۡمَۢا بِجَهَٰلَةٖ فَتُصۡبِحُواْ عَلَىٰ مَا فَعَلۡتُمۡ نَٰدِمِينَ ٦",
+  "tafsir": "يا أيها الذين صدَّقوا الله ورسوله وعملوا بشرعه، إن جاءكم فاسق بخبر فتثبَّتوا من خبره قبل تصديقه ونقله حتى تعرفوا صحته؛ خشية أن تصيبوا قومًا برآء بجناية منكم، فتندموا على ذلك.",
+  "reciterName": "سعد الغامدي",
+  "audioFile": "fixtures/audio/49-6.mp3",
+  "audioDurationSec": 23.196734693877552,
+  "sources": {
+    "text": "https://api.quran.com/api/v4/verses/by_key/49:6?fields=text_qpc_hafs",
+    "tafsir": "https://api.alquran.cloud/v1/ayah/49:6/editions/quran-uthmani,ar.muyassar",
+    "audio": "https://everyayah.com/data/Ghamadi_40kbps/049006.mp3"
+  },
+  "fetchedAt": "2026-11-29T15:21:23.443Z"
+}

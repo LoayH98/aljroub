@@ -1,0 +1,260 @@
+[
+  {
+    "id": "verify-news",
+    "topic": "التثبت من الأخبار قبل نشرها",
+    "ref": "49:6",
+    "situations": [
+      "خبر عاجل معاد توجيهه",
+      "إشاعة عن الجيران",
+      "عرض وهمي"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "mocking",
+    "topic": "السخرية والألقاب",
+    "ref": "49:11",
+    "situations": [
+      "ستيكر بيضحك على غلطة حدا",
+      "لقب بيزعج صاحبه"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "suspicion",
+    "topic": "سوء الظن والتجسس والغيبة",
+    "ref": "49:12",
+    "situations": [
+      "حدا شاف آخر ظهور وفسّرها غلط",
+      "حكي عن قريب غايب"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "reconcile",
+    "topic": "الإصلاح بين المتخاصمين",
+    "ref": "49:10",
+    "situations": [
+      "اثنين زعلانين من بعض بالجروب"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "best-words",
+    "topic": "اختيار الكلام الأحسن",
+    "ref": "17:53",
+    "situations": [
+      "نقاش بيحتد",
+      "رد جارح بلحظة عصبية"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "anger",
+    "topic": "كظم الغيظ والعفو",
+    "ref": "3:134",
+    "situations": [
+      "حدا انعصب من مزحة",
+      "خلاف على تنظيم عزومة"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "parents",
+    "topic": "بر الوالدين والكلام معهم",
+    "ref": "17:23-24",
+    "situations": [
+      "الأب بيسأل سؤال تقني وحدا بيرد بضجر"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "promises",
+    "topic": "الوفاء بالعهد والوعد",
+    "ref": "17:34",
+    "situations": [
+      "وعد يجي ع العزومة وما إجا"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "waste",
+    "topic": "الإسراف",
+    "ref": "7:31",
+    "situations": [
+      "طلبيات أكل كثير وانرمى نصه"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "arrogance",
+    "topic": "التكبر والتفاخر",
+    "ref": "31:18",
+    "situations": [
+      "حدا بيتباهى بشغله أو سيارته"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "manners-voice",
+    "topic": "التواضع وخفض الصوت",
+    "ref": "31:19",
+    "situations": [
+      "رسائل صوتية بصراخ",
+      "كابيتال لوك بالكتابة"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "greeting",
+    "topic": "رد التحية بأحسن منها",
+    "ref": "4:86",
+    "situations": [
+      "صباح الخير من الأب وما حدا رد"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "hardship",
+    "topic": "مع العسر يسر",
+    "ref": "94:5-6",
+    "situations": [
+      "حدا رسب أو ما انقبل بشغل"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "anxiety",
+    "topic": "طمأنينة القلب بذكر الله",
+    "ref": "13:28",
+    "situations": [
+      "قلق قبل امتحان أو مقابلة"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "rizq",
+    "topic": "الرزق على الله",
+    "ref": "11:6",
+    "situations": [
+      "خوف من خسارة الشغل"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "fair-work",
+    "topic": "الأمانة والتطفيف",
+    "ref": "83:1-3",
+    "situations": [
+      "بياع غشّ بالوزن",
+      "شغل ناقص بنفس السعر"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "envy",
+    "topic": "عدم تمني ما عند الآخرين",
+    "ref": "4:32",
+    "situations": [
+      "مقارنة بقريب اشترى بيت أو سيارة"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "forgive",
+    "topic": "العفو والصفح",
+    "ref": "24:22",
+    "situations": [
+      "قريب أساء وبعدين اعتذر"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "honesty",
+    "topic": "الصدق",
+    "ref": "9:119",
+    "situations": [
+      "كذبة بيضا صغيرة كبرت"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "justice",
+    "topic": "العدل حتى مع اللي ما بنحبه",
+    "ref": "5:8",
+    "situations": [
+      "الحكم على حدا بسبب خلاف قديم"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "make-room",
+    "topic": "آداب المجلس والتفسح",
+    "ref": "58:11",
+    "situations": [
+      "عزومة وما في محل للضيوف"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "gratitude",
+    "topic": "الشكر",
+    "ref": "14:7",
+    "situations": [
+      "تذمر من إشي بسيط والنعم كثير"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "repel-good",
+    "topic": "الدفع بالتي هي أحسن",
+    "ref": "41:34",
+    "situations": [
+      "جار مزعج ورد لطيف بيغير الموقف"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "idle-talk",
+    "topic": "الإعراض عن اللغو",
+    "ref": "23:3",
+    "situations": [
+      "جدال طويل على إشي تافه"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  },
+  {
+    "id": "patience",
+    "topic": "الاستعانة بالصبر والصلاة",
+    "ref": "2:153",
+    "situations": [
+      "ضغط شغل ومشاكل ورا بعض"
+    ],
+    "approved": true,
+    "lastUsedEpisode": null
+  }
+]

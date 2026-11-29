@@ -1,0 +1,42 @@
+{
+  "name": "aljroub",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "check-api": "tsx src/cli/checkApi.ts",
+    "build-fixture": "tsx src/cli/buildFixture.ts",
+    "make-pop": "tsx src/cli/makePop.ts",
+    "studio": "remotion studio src/remotion/index.ts",
+    "stills": "tsx src/cli/stills.ts",
+    "preview": "remotion render src/remotion/index.ts Episode out/preview.mp4",
+    "typecheck": "tsc --noEmit",
+    "review-topics": "tsx src/cli/reviewTopics.ts",
+    "test": "vitest run",
+    "gen-samples": "tsx src/cli/genSamples.ts",
+    "daily": "tsx src/cli/daily.ts",
+    "poll": "tsx src/cli/poll.ts"
+  },
+  "dependencies": {
+    "@fontsource/tajawal": "5.3.0",
+    "@remotion/bundler": "4.0.547",
+    "@remotion/cli": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "dotenv": "18.0.10",
+    "mediabunny": "1.66.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.547",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "@types/react": "19.3.3",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "4.1.12"
+  }
+}
