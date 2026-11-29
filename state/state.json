@@ -1,9 +1,26 @@
 {
   "telegramOffset": 493024386,
-  "episodeCounter": 0,
+  "episodeCounter": 1,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
-  "queue": [],
-  "history": []
+  "queue": [
+    "ep-001-verify-news"
+  ],
+  "history": [
+    {
+      "id": "ep-001-verify-news",
+      "number": 1,
+      "topicId": "verify-news",
+      "ref": "49:6",
+      "title": "لبن أبو نبيل والبطن المغصوب",
+      "summary": "أبو العبد كاد يفضح جاره أبو نبيل بسبب تسجيل صوتي مجهول ومغص ظنه تسمماً، حتى أثبتت سما أن اللبن سليم والمغص بسبب الشطة وأن الموزع المطرود هو صاحب الإشاعة.",
+      "mistakeCharacter": "abu_alabd",
+      "themeId": "zaytoun",
+      "status": "pending_review",
+      "createdAt": "2026-11-29T23:56:43.289Z",
+      "telegramFileId": "BAACAgQAAxkDAAMYawy8JCA1hhoGqHI9JbTAMWzNIQcAAq4lAAKbA2hQ30M82V4AAf7zPQQ",
+      "topicPrevLastUsed": null
+    }
+  ]
 }
