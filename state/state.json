@@ -1,11 +1,12 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 1,
+  "episodeCounter": 2,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
   "queue": [
-    "ep-001-verify-news"
+    "ep-001-verify-news",
+    "ep-002-mocking"
   ],
   "history": [
     {
@@ -20,6 +21,20 @@
       "status": "pending_review",
       "createdAt": "2026-11-29T23:56:43.289Z",
       "telegramFileId": "BAACAgQAAxkDAAMYawy8JCA1hhoGqHI9JbTAMWzNIQcAAq4lAAKbA2hQ30M82V4AAf7zPQQ",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-002-mocking",
+      "number": 2,
+      "topicId": "mocking",
+      "ref": "49:11",
+      "title": "شوفير التنكة المصديّة",
+      "summary": "أم سامي سخرت من سيارة الأستاذ جميل ولقبته بأبو تنكة، لتكتشف أنه باع سيارته لعلاج أخوه وجاء يطمئن عليها بكيس كمنتينا.",
+      "mistakeCharacter": "um_sami",
+      "themeId": "ramli",
+      "status": "pending_review",
+      "createdAt": "2026-12-04T04:27:23.358Z",
+      "telegramFileId": "BAACAgQAAxkDAAMbaxJBnac2B0s7XsClam_JakdgTT4AAhEgAAKYZJlQYFJTg33GUuc9BA",
       "topicPrevLastUsed": null
     }
   ]
