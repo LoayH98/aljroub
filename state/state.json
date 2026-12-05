@@ -1,12 +1,13 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 2,
+  "episodeCounter": 3,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
   "queue": [
     "ep-001-verify-news",
-    "ep-002-mocking"
+    "ep-002-mocking",
+    "ep-003-suspicion"
   ],
   "history": [
     {
@@ -35,6 +36,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-04T04:27:23.358Z",
       "telegramFileId": "BAACAgQAAxkDAAMbaxJBnac2B0s7XsClam_JakdgTT4AAhEgAAKYZJlQYFJTg33GUuc9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-003-suspicion",
+      "number": 3,
+      "topicId": "suspicion",
+      "ref": "49:12",
+      "title": "شادر الفجر ومحبس المخزن",
+      "summary": "كرم اتهم بلال بسرقة أكياس الإسمنت بعدما تجسس على بلكونته، ليتضح أن بلال أنقذها من فيضان محبس المي.",
+      "mistakeCharacter": "karam",
+      "themeId": "bahr",
+      "status": "pending_review",
+      "createdAt": "2026-12-05T11:58:35.457Z",
+      "telegramFileId": "BAACAgQAAxkDAAMcaxP81c534w7q3FyMI-TbOJO4DGEAAuoiAAKw6qBQTEkBygilJqo9BA",
       "topicPrevLastUsed": null
     }
   ]
