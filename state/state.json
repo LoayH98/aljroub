@@ -1,13 +1,14 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 3,
+  "episodeCounter": 4,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
   "queue": [
     "ep-001-verify-news",
     "ep-002-mocking",
-    "ep-003-suspicion"
+    "ep-003-suspicion",
+    "ep-004-reconcile"
   ],
   "history": [
     {
@@ -50,6 +51,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-05T11:58:35.457Z",
       "telegramFileId": "BAACAgQAAxkDAAMcaxP81c534w7q3FyMI-TbOJO4DGEAAuoiAAKw6qBQTEkBygilJqo9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-004-reconcile",
+      "number": 4,
+      "topicId": "reconcile",
+      "ref": "49:10",
+      "title": "خدش السايلنت",
+      "summary": "سما فاقمت الخلاف بين زياد وكرم باتهام الأخير بخدش السيارة، حتى كشفت كاميرا الدكان أن سيارة الغاز هي السبب، فاعتذرت وأصلح زياد علاقته بكرم.",
+      "mistakeCharacter": "sama",
+      "themeId": "layl",
+      "status": "pending_review",
+      "createdAt": "2026-12-10T18:21:55.043Z",
+      "telegramFileId": "BAACAgQAAxkDAAMdaxruGiwe04--SuHvO2uEDc9FeRgAArokAALYY9hQVCGv-PzGb_k9BA",
       "topicPrevLastUsed": null
     }
   ]
