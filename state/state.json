@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 4,
+  "episodeCounter": 5,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -8,7 +8,8 @@
     "ep-001-verify-news",
     "ep-002-mocking",
     "ep-003-suspicion",
-    "ep-004-reconcile"
+    "ep-004-reconcile",
+    "ep-005-best-words"
   ],
   "history": [
     {
@@ -65,6 +66,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-10T18:21:55.043Z",
       "telegramFileId": "BAACAgQAAxkDAAMdaxruGiwe04--SuHvO2uEDc9FeRgAArokAALYY9hQVCGv-PzGb_k9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-005-best-words",
+      "number": 5,
+      "topicId": "best-words",
+      "ref": "17:53",
+      "title": "عزومة ستي وصينية الحلبة",
+      "summary": "زياد ينفعل على كرم بسبب تصويت غداء ستي ويجرحه فيغادر، لكنه يراجع نفسه ويعتذر بصدق ويحضر صينية الحلبة فتصفو القلوب.",
+      "mistakeCharacter": "ziad",
+      "themeId": "zaytoun",
+      "status": "pending_review",
+      "createdAt": "2026-12-11T19:39:16.184Z",
+      "telegramFileId": "BAACAgQAAxkDAAMeaxxRvLfmUxHFfeeuVGhYbZr1uqwAAqIfAALYY-BQWrJlbipPE409BA",
       "topicPrevLastUsed": null
     }
   ]
