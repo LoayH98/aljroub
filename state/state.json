@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 5,
+  "episodeCounter": 6,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -9,7 +9,8 @@
     "ep-002-mocking",
     "ep-003-suspicion",
     "ep-004-reconcile",
-    "ep-005-best-words"
+    "ep-005-best-words",
+    "ep-006-anger"
   ],
   "history": [
     {
@@ -80,6 +81,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-11T19:39:16.184Z",
       "telegramFileId": "BAACAgQAAxkDAAMeaxxRvLfmUxHFfeeuVGhYbZr1uqwAAqIfAALYY-BQWrJlbipPE409BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-006-anger",
+      "number": 6,
+      "topicId": "anger",
+      "ref": "3:134",
+      "title": "سدر الكنافة المفروم",
+      "summary": "أبو العبد ينفعل على كرم لتسببه بإتلاف سدر الكنافة، فيكظم غيظه ويعتذر ليكتشف أن كرم دفع قسطه ليشتري بديلاً.",
+      "mistakeCharacter": "abu_alabd",
+      "themeId": "ramli",
+      "status": "pending_review",
+      "createdAt": "2026-12-12T18:14:05.386Z",
+      "telegramFileId": "BAACAgQAAxkDAAMfax2PTk2kcEmH-8avTJa1Nv5g0aIAAn4iAAI7G_BQIHfYoEzWLcY9BA",
       "topicPrevLastUsed": null
     }
   ]
