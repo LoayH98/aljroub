@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 6,
+  "episodeCounter": 7,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -10,7 +10,8 @@
     "ep-003-suspicion",
     "ep-004-reconcile",
     "ep-005-best-words",
-    "ep-006-anger"
+    "ep-006-anger",
+    "ep-007-parents"
   ],
   "history": [
     {
@@ -95,6 +96,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-12T18:14:05.386Z",
       "telegramFileId": "BAACAgQAAxkDAAMfax2PTk2kcEmH-8avTJa1Nv5g0aIAAn4iAAI7G_BQIHfYoEzWLcY9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-007-parents",
+      "number": 7,
+      "topicId": "parents",
+      "ref": "17:23-24",
+      "title": "تسجيل الصبح وخاطر أبونا",
+      "summary": "زياد ينفعل على والده بسبب تشغيله تسجيلاً صوتياً بالخطأ فيغادر الأب حزيناً، لكن خالتهم تكشف أنه كان يستمع لصوت ابنه بفخر، فيسارع زياد للاعتذار وتقبيل رأسه.",
+      "mistakeCharacter": "um_sami",
+      "themeId": "bahr",
+      "status": "pending_review",
+      "createdAt": "2026-12-13T17:44:37.905Z",
+      "telegramFileId": "BAACAgQAAxkDAAMgax7Z6aNb98BbkU59vcpSVExApEQAAt4hAAJtKPhQt_VqCK99GbM9BA",
       "topicPrevLastUsed": null
     }
   ]
