@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 7,
+  "episodeCounter": 8,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -11,7 +11,8 @@
     "ep-004-reconcile",
     "ep-005-best-words",
     "ep-006-anger",
-    "ep-007-parents"
+    "ep-007-parents",
+    "ep-008-promises"
   ],
   "history": [
     {
@@ -110,6 +111,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-13T17:44:37.905Z",
       "telegramFileId": "BAACAgQAAxkDAAMgax7Z6aNb98BbkU59vcpSVExApEQAAt4hAAJtKPhQt_VqCK99GbM9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-008-promises",
+      "number": 8,
+      "topicId": "promises",
+      "ref": "17:34",
+      "title": "طقم الكورة وأمانة ابن المرحوم",
+      "summary": "كرم يستهتر بأمانة ووعد تسجيل ابن عمهم اليتيم بالنادي، لكنه يتدارك الأمر ويركض لتسجيله وإسعاده والوفاء بعهده.",
+      "mistakeCharacter": "karam",
+      "themeId": "layl",
+      "status": "pending_review",
+      "createdAt": "2026-12-14T19:30:29.550Z",
+      "telegramFileId": "BAACAgQAAxkDAAMhayBELySCrCPGUu_r4fT9QaJdqloAAmYiAAJtKAhR9CvWZYZ_nAo9BA",
       "topicPrevLastUsed": null
     }
   ]
