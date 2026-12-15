@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 8,
+  "episodeCounter": 9,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -12,7 +12,8 @@
     "ep-005-best-words",
     "ep-006-anger",
     "ep-007-parents",
-    "ep-008-promises"
+    "ep-008-promises",
+    "ep-009-waste"
   ],
   "history": [
     {
@@ -125,6 +126,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-14T19:30:29.550Z",
       "telegramFileId": "BAACAgQAAxkDAAMhayBELySCrCPGUu_r4fT9QaJdqloAAmYiAAJtKAhR9CvWZYZ_nAo9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-009-waste",
+      "number": 9,
+      "topicId": "waste",
+      "ref": "7:31",
+      "title": "عزومة التخرج والبوفيه",
+      "summary": "سما كادت تدفع والدها للاستدانة بطلب طعام بوفيه بـ 900 شيكل، لكنها تراجعت واعتمدت معجنات خالتها التي أكلتها صاحباتها بشهية دون إسراف.",
+      "mistakeCharacter": "sama",
+      "themeId": "zaytoun",
+      "status": "pending_review",
+      "createdAt": "2026-12-15T23:10:39.306Z",
+      "telegramFileId": "BAACAgQAAxkDAAMiayHJWXlP-16d0ousqwHmnFc6DmEAAgoiAAIqDghRwYSUTg_XZm89BA",
       "topicPrevLastUsed": null
     }
   ]
