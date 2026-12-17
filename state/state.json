@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 9,
+  "episodeCounter": 10,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -13,7 +13,8 @@
     "ep-006-anger",
     "ep-007-parents",
     "ep-008-promises",
-    "ep-009-waste"
+    "ep-009-waste",
+    "ep-010-arrogance"
   ],
   "history": [
     {
@@ -140,6 +141,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-15T23:10:39.306Z",
       "telegramFileId": "BAACAgQAAxkDAAMiayHJWXlP-16d0ousqwHmnFc6DmEAAgoiAAIqDghRwYSUTg_XZm89BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-010-arrogance",
+      "number": 10,
+      "topicId": "arrogance",
+      "ref": "31:18",
+      "title": "البدلة الإيطالية وخياط الحارة",
+      "summary": "زياد يتفاخر ببدلته الغالية ويتعالى على كرم وخياط الحارة، لكن سحاب بنطاله ينفرط بالصالة فينقذه كرم بدبوس خياط الحارة، ليدرك زياد خطأ كبره.",
+      "mistakeCharacter": "ziad",
+      "themeId": "ramli",
+      "status": "pending_review",
+      "createdAt": "2026-12-17T10:00:48.879Z",
+      "telegramFileId": "BAACAgQAAxkDAAMjayOzNTle1dh_uvX4Yn5o-9dU00QAAhMiAALoaSFRLBZrjyorBp49BA",
       "topicPrevLastUsed": null
     }
   ]
