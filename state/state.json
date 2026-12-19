@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 10,
+  "episodeCounter": 11,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -14,7 +14,8 @@
     "ep-007-parents",
     "ep-008-promises",
     "ep-009-waste",
-    "ep-010-arrogance"
+    "ep-010-arrogance",
+    "ep-011-manners-voice"
   ],
   "history": [
     {
@@ -155,6 +156,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-17T10:00:48.879Z",
       "telegramFileId": "BAACAgQAAxkDAAMjayOzNTle1dh_uvX4Yn5o-9dU00QAAhMiAALoaSFRLBZrjyorBp49BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-011-manners-voice",
+      "number": 11,
+      "topicId": "manners-voice",
+      "ref": "31:19",
+      "title": "فويس الحارة وصورة الرصيف",
+      "summary": "أبو العبد يفقد صوابه ويصرخ بالشارع لقفل كراجه، فينسكب الشاي عليه ويكتشف أن صاحب السيارة يسعف والده المغمى عليه فيخجل ويرافقهما بالإسعاف.",
+      "mistakeCharacter": "abu_alabd",
+      "themeId": "bahr",
+      "status": "pending_review",
+      "createdAt": "2026-12-19T09:16:01.403Z",
+      "telegramFileId": "BAACAgQAAxkDAAMkayZLrwOYXLRtVPPBnaPOQSXOPhsAAlAkAALvgjFR8_PYNTx5aAQ9BA",
       "topicPrevLastUsed": null
     }
   ]
