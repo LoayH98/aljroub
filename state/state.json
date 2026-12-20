@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 11,
+  "episodeCounter": 12,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -15,7 +15,8 @@
     "ep-008-promises",
     "ep-009-waste",
     "ep-010-arrogance",
-    "ep-011-manners-voice"
+    "ep-011-manners-voice",
+    "ep-012-greeting"
   ],
   "history": [
     {
@@ -170,6 +171,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-19T09:16:01.403Z",
       "telegramFileId": "BAACAgQAAxkDAAMkayZLrwOYXLRtVPPBnaPOQSXOPhsAAlAkAALvgjFR8_PYNTx5aAQ9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-012-greeting",
+      "number": 12,
+      "topicId": "greeting",
+      "ref": "4:86",
+      "title": "استفتاء الورد وكعك القدس",
+      "summary": "أم سامي تنشئ استفتاء لمنع رسائل الصباح فتجرح مشاعر أبو العبد ويغادر، ثم تتدارك وتسترضيه برد تحية أجمل ويجتمعون على كعك القدس.",
+      "mistakeCharacter": "um_sami",
+      "themeId": "layl",
+      "status": "pending_review",
+      "createdAt": "2026-12-20T09:31:42.257Z",
+      "telegramFileId": "BAACAgQAAxkDAAMlayeg2M9ghcOL6OCKE4bSGeUf-YcAArofAAK1_EBRhndvqi-uScg9BA",
       "topicPrevLastUsed": null
     }
   ]
