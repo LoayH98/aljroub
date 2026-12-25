@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 12,
+  "episodeCounter": 13,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -16,7 +16,8 @@
     "ep-009-waste",
     "ep-010-arrogance",
     "ep-011-manners-voice",
-    "ep-012-greeting"
+    "ep-012-greeting",
+    "ep-013-hardship"
   ],
   "history": [
     {
@@ -185,6 +186,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-20T09:31:42.257Z",
       "telegramFileId": "BAACAgQAAxkDAAMlayeg2M9ghcOL6OCKE4bSGeUf-YcAArofAAK1_EBRhndvqi-uScg9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-013-hardship",
+      "number": 13,
+      "topicId": "hardship",
+      "ref": "94:5-6",
+      "title": "امتحان النقابة واللمبة المكسورة",
+      "summary": "زياد يرسب بنقابة المهندسين ويقرر ترك مجاله بعد سخرية كرم، لكن سما تكتشف خطأً تصحيحياً يجعله ناجحاً، فيلحق به كرم ويبشره ويصلح لمبته.",
+      "mistakeCharacter": "karam",
+      "themeId": "zaytoun",
+      "status": "pending_review",
+      "createdAt": "2026-12-25T10:39:25.120Z",
+      "telegramFileId": "BAACAgQAAxkDAAMmay5INg6T0hIlqij8X72UgZJ9gnEAAlsuAAIKqnBRPKQJOame5hg9BA",
       "topicPrevLastUsed": null
     }
   ]
