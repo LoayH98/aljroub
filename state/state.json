@@ -1,6 +1,6 @@
 {
   "telegramOffset": 493024388,
-  "episodeCounter": 13,
+  "episodeCounter": 14,
   "paused": false,
   "nextTopicId": null,
   "pendingComment": null,
@@ -17,7 +17,8 @@
     "ep-010-arrogance",
     "ep-011-manners-voice",
     "ep-012-greeting",
-    "ep-013-hardship"
+    "ep-013-hardship",
+    "ep-014-anxiety"
   ],
   "history": [
     {
@@ -200,6 +201,20 @@
       "status": "pending_review",
       "createdAt": "2026-12-25T10:39:25.120Z",
       "telegramFileId": "BAACAgQAAxkDAAMmay5INg6T0hIlqij8X72UgZJ9gnEAAlsuAAIKqnBRPKQJOame5hg9BA",
+      "topicPrevLastUsed": null
+    },
+    {
+      "id": "ep-014-anxiety",
+      "number": 14,
+      "topicId": "anxiety",
+      "ref": "13:28",
+      "title": "مقابلة المنحة وفنجان النسكافيه",
+      "summary": "سما تصاب بنوبة هلع وتغادر الجروب لإلغاء مقابلة منحة دراسية، فتذكرها العيلة بملاحظتها في الدفتر الأزرق عن ذكر الله والتوكل، فتسكن وتتراجع عن إلغاء حلمها.",
+      "mistakeCharacter": "sama",
+      "themeId": "ramli",
+      "status": "pending_review",
+      "createdAt": "2026-12-26T10:15:58.635Z",
+      "telegramFileId": "BAACAgQAAxkDAAMnay-UR4Z6mm_rJFwJLV-uVgw5JKwAAqQoAAIl6HhRrohBDi2KIJs9BA",
       "topicPrevLastUsed": null
     }
   ]
